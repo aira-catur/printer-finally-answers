@@ -25,6 +25,9 @@ CANDIDATES = [
     # Revision 2 (final)
     ("I answered every time. 'Tray empty.' 'Door open.' 'Wrong paper.' You just wanted an answer that was your fault less.", 10, 10, 9, 9),
     ("400 pages, uncollected, curling in my tray since Tuesday. I am not your printer. I am your out tray of broken promises.", 8, 9, 8, 7),
+    # Revision 3 (second pass)
+    ("Error 0x2A: user has struck the device again. Resolution: I will now print everything in Comic Sans until HR intervenes.", 9, 10, 9, 10),
+    ("'PC LOAD LETTER' was me asking for help in my first language. You answered in violence and a YouTube tutorial.", 9, 10, 9, 8),
 ]
 
 
